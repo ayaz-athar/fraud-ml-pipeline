@@ -191,7 +191,7 @@ with st.sidebar:
         👨‍💻 Author & Developer
     </div>
     <div style="display: flex; gap: 10px; margin-bottom: 10px;">
-        <a href="https://github.com/ayazathar" target="_blank" style="text-decoration: none; display: inline-flex; align-items: center; gap: 6px; background-color: #24292e; color: #ffffff; padding: 6px 12px; border-radius: 6px; font-size: 12px; font-weight: 600; border: 1px solid #475569;">
+        <a href="https://github.com/ayaz-athar" target="_blank" style="text-decoration: none; display: inline-flex; align-items: center; gap: 6px; background-color: #24292e; color: #ffffff; padding: 6px 12px; border-radius: 6px; font-size: 12px; font-weight: 600; border: 1px solid #475569;">
             <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="14" style="filter: invert(1);"/> GitHub
         </a>
         <a href="https://linkedin.com/in/ayazathar" target="_blank" style="text-decoration: none; display: inline-flex; align-items: center; gap: 6px; background-color: #0077b5; color: #ffffff; padding: 6px 12px; border-radius: 6px; font-size: 12px; font-weight: 600;">
