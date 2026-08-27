@@ -1,0 +1,252 @@
+{
+  "metadata": {
+    "generated_at": "2026-08-27T19:56:33.912930",
+    "reference_samples": 15000,
+    "current_samples": 20,
+    "ks_alpha_threshold": 0.05,
+    "ks_stat_threshold": 0.1,
+    "psi_threshold": 0.1,
+    "dataset_drift_threshold": 0.33
+  },
+  "summary": {
+    "total_features_tested": 9,
+    "drifted_features_count": 7,
+    "drift_share_pct": 77.78,
+    "dataset_drift_detected": true,
+    "health_status": "CRITICAL_DRIFT"
+  },
+  "features": {
+    "amount": {
+      "feature": "amount",
+      "type": "numerical",
+      "test_used": "Kolmogorov-Smirnov (2-sample)",
+      "ks_statistic": 0.8324,
+      "p_value": 0.0,
+      "psi": 6.8324,
+      "is_drifted": true,
+      "status": "DRIFT_DETECTED",
+      "reference_stats": {
+        "count": 15000,
+        "mean": 51.8906,
+        "std": 106.7151,
+        "median": 33.885,
+        "min": 1.19,
+        "max": 7987.81
+      },
+      "current_stats": {
+        "count": 20,
+        "mean": 1325.12,
+        "std": 1542.5466,
+        "median": 75.2,
+        "min": 75.2,
+        "max": 3500.0
+      },
+      "mean_shift_pct": 2453.68
+    },
+    "distance_from_home": {
+      "feature": "distance_from_home",
+      "type": "numerical",
+      "test_used": "Kolmogorov-Smirnov (2-sample)",
+      "ks_statistic": 0.3995,
+      "p_value": 0.002159,
+      "psi": 6.8364,
+      "is_drifted": true,
+      "status": "DRIFT_DETECTED",
+      "reference_stats": {
+        "count": 15000,
+        "mean": 14.1114,
+        "std": 24.1599,
+        "median": 8.6,
+        "min": 0.0,
+        "max": 496.22
+      },
+      "current_stats": {
+        "count": 20,
+        "mean": 192.7,
+        "std": 235.3271,
+        "median": 4.5,
+        "min": 4.5,
+        "max": 550.0
+      },
+      "mean_shift_pct": 1265.57
+    },
+    "distance_from_last_transaction": {
+      "feature": "distance_from_last_transaction",
+      "type": "numerical",
+      "test_used": "Kolmogorov-Smirnov (2-sample)",
+      "ks_statistic": 0.399,
+      "p_value": 0.002194,
+      "psi": 6.8199,
+      "is_drifted": true,
+      "status": "DRIFT_DETECTED",
+      "reference_stats": {
+        "count": 15000,
+        "mean": 6.6314,
+        "std": 17.5329,
+        "median": 3.57,
+        "min": 0.0,
+        "max": 677.62
+      },
+      "current_stats": {
+        "count": 20,
+        "mean": 114.72,
+        "std": 140.7842,
+        "median": 1.2,
+        "min": 1.2,
+        "max": 320.0
+      },
+      "mean_shift_pct": 1629.95
+    },
+    "ratio_to_median_amount": {
+      "feature": "ratio_to_median_amount",
+      "type": "numerical",
+      "test_used": "Kolmogorov-Smirnov (2-sample)",
+      "ks_statistic": 0.5389,
+      "p_value": 6e-06,
+      "psi": 6.9386,
+      "is_drifted": true,
+      "status": "DRIFT_DETECTED",
+      "reference_stats": {
+        "count": 15000,
+        "mean": 1.1907,
+        "std": 1.3735,
+        "median": 1.01,
+        "min": 0.23,
+        "max": 50.0
+      },
+      "current_stats": {
+        "count": 20,
+        "mean": 9.23,
+        "std": 10.26,
+        "median": 1.05,
+        "min": 1.05,
+        "max": 25.0
+      },
+      "mean_shift_pct": 675.15
+    },
+    "transactions_last_24h": {
+      "feature": "transactions_last_24h",
+      "type": "numerical",
+      "test_used": "Kolmogorov-Smirnov (2-sample)",
+      "ks_statistic": 0.3843,
+      "p_value": 0.003619,
+      "psi": 5.3108,
+      "is_drifted": true,
+      "status": "DRIFT_DETECTED",
+      "reference_stats": {
+        "count": 15000,
+        "mean": 2.6293,
+        "std": 1.7896,
+        "median": 2.0,
+        "min": 0.0,
+        "max": 18.0
+      },
+      "current_stats": {
+        "count": 20,
+        "mean": 5.2,
+        "std": 4.1183,
+        "median": 2.0,
+        "min": 2.0,
+        "max": 12.0
+      },
+      "mean_shift_pct": 97.77
+    },
+    "device_trust_score": {
+      "feature": "device_trust_score",
+      "type": "numerical",
+      "test_used": "Kolmogorov-Smirnov (2-sample)",
+      "ks_statistic": 0.5077,
+      "p_value": 2.6e-05,
+      "psi": 6.8303,
+      "is_drifted": true,
+      "status": "DRIFT_DETECTED",
+      "reference_stats": {
+        "count": 15000,
+        "mean": 0.79,
+        "std": 0.1431,
+        "median": 0.8187,
+        "min": 0.01,
+        "max": 0.99
+      },
+      "current_stats": {
+        "count": 20,
+        "mean": 0.578,
+        "std": 0.4435,
+        "median": 0.94,
+        "min": 0.02,
+        "max": 0.94
+      },
+      "mean_shift_pct": -26.83
+    },
+    "merchant_category": {
+      "feature": "merchant_category",
+      "type": "categorical",
+      "test_used": "Chi-Square Contingency & Categorical PSI",
+      "chi2_statistic": 49.4828,
+      "p_value": 0.0,
+      "psi": 5.3381,
+      "is_drifted": true,
+      "status": "DRIFT_DETECTED",
+      "reference_distribution": {
+        "grocery": 0.288,
+        "dining": 0.2555,
+        "retail": 0.1747,
+        "electronics": 0.106,
+        "travel": 0.0827,
+        "entertainment": 0.0696,
+        "crypto_gaming": 0.0235
+      },
+      "current_distribution": {
+        "dining": 0.6,
+        "crypto_gaming": 0.2,
+        "electronics": 0.2
+      }
+    },
+    "card_type": {
+      "feature": "card_type",
+      "type": "categorical",
+      "test_used": "Chi-Square Contingency & Categorical PSI",
+      "chi2_statistic": 3.5372,
+      "p_value": 0.315969,
+      "psi": 0.4472,
+      "is_drifted": false,
+      "status": "WARNING",
+      "reference_distribution": {
+        "visa": 0.4527,
+        "mastercard": 0.3473,
+        "amex": 0.15,
+        "discover": 0.05
+      },
+      "current_distribution": {
+        "visa": 0.6,
+        "mastercard": 0.2,
+        "amex": 0.2
+      }
+    },
+    "is_online_order": {
+      "feature": "is_online_order",
+      "type": "categorical",
+      "test_used": "Chi-Square Contingency & Categorical PSI",
+      "chi2_statistic": 0.0151,
+      "p_value": 0.902044,
+      "psi": 0.0062,
+      "is_drifted": false,
+      "status": "NO_DRIFT",
+      "reference_distribution": {
+        "0": 0.6383,
+        "1": 0.3617
+      },
+      "current_distribution": {
+        "0": 0.6,
+        "1": 0.4
+      }
+    }
+  },
+  "prediction_drift": {
+    "feature": "output_prediction",
+    "type": "probability",
+    "current_mean_probability": 0.3987,
+    "current_flagged_rate_pct": 40.0,
+    "sample_count": 20
+  }
+}

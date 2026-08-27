@@ -1,0 +1,86 @@
+﻿# ==============================================================================
+# ML Pipeline Configuration - Fraud Detection System
+# ==============================================================================
+
+paths:
+  raw_data_path: "data/raw/transactions.csv"
+  processed_train_data_path: "data/processed/train_features.csv"
+  processed_test_data_path: "data/processed/test_features.csv"
+  model_dir: "models"
+  model_path: "models/xgb_fraud_model.joblib"
+  preprocessor_path: "models/preprocessor.joblib"
+  metadata_path: "models/model_metadata.json"
+  monitoring_report_dir: "monitoring/reports"
+
+dataset:
+  target_col: "is_fraud"
+  id_col: "transaction_id"
+  test_size: 0.20
+  random_state: 42
+  stratify: true
+  
+  numerical_features:
+    - "amount"
+    - "distance_from_home"
+    - "distance_from_last_transaction"
+    - "ratio_to_median_amount"
+    - "transactions_last_24h"
+    - "device_trust_score"
+
+  categorical_features:
+    - "merchant_category"
+    - "card_type"
+    - "is_online_order"
+
+smote:
+  enabled: true
+  sampling_strategy: 0.25  # Oversample minority class to 25% ratio of majority
+  k_neighbors: 5
+  random_state: 42
+
+xgboost:
+  n_estimators: 200
+  max_depth: 5
+  learning_rate: 0.05
+  subsample: 0.8
+  colsample_bytree: 0.8
+  min_child_weight: 3
+  gamma: 0.1
+  scale_pos_weight: 1.0
+  eval_metric: "aucpr"
+  early_stopping_rounds: 25
+  random_state: 42
+  n_jobs: -1
+
+inference:
+  default_threshold: 0.50
+  risk_tiers:
+    low_max: 0.30
+    medium_max: 0.70
+
+monitoring:
+  psi_bin_strategy: "quantile"
+  psi_num_bins: 10
+  thresholds:
+    psi_warning: 0.10
+    psi_alert: 0.25
+    ks_alpha: 0.05
+    prediction_drift_psi: 0.10
+
+# Alerting & Incident Response Configuration
+alerts:
+  log_path: "monitoring/alerts.log"
+  webhook_url: null  # Set webhook URL or export ALERT_WEBHOOK_URL env var
+  email:
+    enabled: false
+    smtp_server: "smtp.example.com"
+    smtp_port: 587
+    to_email: "mlops-alerts@example.com"
+  thresholds:
+    min_f1_score: 0.92
+    min_recall: 0.90
+    min_precision: 0.85
+    min_roc_auc: 0.95
+    max_feature_psi: 0.25
+    max_dataset_drift_share: 0.33
+    max_missing_rate_pct: 5.0

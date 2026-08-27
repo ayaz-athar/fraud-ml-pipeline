@@ -1,0 +1,100 @@
+{
+  "timestamp": "2026-08-27T19:49:43.983112",
+  "reference_sample_count": 15000,
+  "current_sample_count": 15000,
+  "overall_status": "HEALTHY_NO_DRIFT",
+  "feature_drift": {
+    "amount": {
+      "type": "numerical",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "ks_p_value": 1.0,
+      "is_statistically_significant": false,
+      "drift_status": "NO_DRIFT",
+      "ref_mean": 51.8906,
+      "curr_mean": 51.8906
+    },
+    "distance_from_home": {
+      "type": "numerical",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "ks_p_value": 1.0,
+      "is_statistically_significant": false,
+      "drift_status": "NO_DRIFT",
+      "ref_mean": 14.1114,
+      "curr_mean": 14.1114
+    },
+    "distance_from_last_transaction": {
+      "type": "numerical",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "ks_p_value": 1.0,
+      "is_statistically_significant": false,
+      "drift_status": "NO_DRIFT",
+      "ref_mean": 6.6314,
+      "curr_mean": 6.6314
+    },
+    "ratio_to_median_amount": {
+      "type": "numerical",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "ks_p_value": 1.0,
+      "is_statistically_significant": false,
+      "drift_status": "NO_DRIFT",
+      "ref_mean": 1.1907,
+      "curr_mean": 1.1907
+    },
+    "transactions_last_24h": {
+      "type": "numerical",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "ks_p_value": 1.0,
+      "is_statistically_significant": false,
+      "drift_status": "NO_DRIFT",
+      "ref_mean": 2.6293,
+      "curr_mean": 2.6293
+    },
+    "device_trust_score": {
+      "type": "numerical",
+      "psi": 0.0,
+      "ks_statistic": 0.0,
+      "ks_p_value": 1.0,
+      "is_statistically_significant": false,
+      "drift_status": "NO_DRIFT",
+      "ref_mean": 0.79,
+      "curr_mean": 0.79
+    },
+    "merchant_category": {
+      "type": "categorical",
+      "psi": 0.0,
+      "drift_status": "NO_DRIFT"
+    },
+    "card_type": {
+      "type": "categorical",
+      "psi": 0.0,
+      "drift_status": "NO_DRIFT"
+    },
+    "is_online_order": {
+      "type": "categorical",
+      "psi": 0.0,
+      "drift_status": "NO_DRIFT"
+    }
+  },
+  "prediction_drift": {
+    "psi": null,
+    "drift_status": "REFERENCE_SCORES_NOT_AVAILABLE",
+    "current_mean_score": 0.0193,
+    "current_fraud_rate_pct": 1.79
+  },
+  "missing_value_rates": {
+    "amount": 0.0,
+    "distance_from_home": 0.0,
+    "distance_from_last_transaction": 0.0,
+    "ratio_to_median_amount": 0.0,
+    "transactions_last_24h": 0.0,
+    "device_trust_score": 0.0,
+    "merchant_category": 0.0,
+    "card_type": 0.0,
+    "is_online_order": 0.0
+  }
+}

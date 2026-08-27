@@ -1,0 +1,107 @@
+{
+  "created_at": "2026-08-27T20:26:41.137541",
+  "model_type": "XGBClassifier",
+  "smote_applied": true,
+  "smote_strategy": 0.25,
+  "train_samples_after_smote": 14730,
+  "test_samples": 3000,
+  "feature_names": [
+    "amount",
+    "distance_from_home",
+    "distance_from_last_transaction",
+    "ratio_to_median_amount",
+    "transactions_last_24h",
+    "device_trust_score",
+    "merchant_category_crypto_gaming",
+    "merchant_category_dining",
+    "merchant_category_electronics",
+    "merchant_category_entertainment",
+    "merchant_category_grocery",
+    "merchant_category_retail",
+    "merchant_category_travel",
+    "card_type_amex",
+    "card_type_discover",
+    "card_type_mastercard",
+    "card_type_visa",
+    "is_online_order_0",
+    "is_online_order_1"
+  ],
+  "feature_importances": {
+    "device_trust_score": 0.8610908389091492,
+    "distance_from_last_transaction": 0.10500749945640564,
+    "distance_from_home": 0.019482390955090523,
+    "transactions_last_24h": 0.00701850326731801,
+    "amount": 0.0033386661671102047,
+    "is_online_order_1": 0.0017465964192524552,
+    "ratio_to_median_amount": 0.0016926454845815897,
+    "is_online_order_0": 0.00035650868085213006,
+    "merchant_category_grocery": 0.0002664325584191829,
+    "merchant_category_crypto_gaming": 0.0,
+    "merchant_category_dining": 0.0,
+    "merchant_category_electronics": 0.0,
+    "merchant_category_entertainment": 0.0,
+    "merchant_category_retail": 0.0,
+    "merchant_category_travel": 0.0,
+    "card_type_amex": 0.0,
+    "card_type_discover": 0.0,
+    "card_type_mastercard": 0.0,
+    "card_type_visa": 0.0
+  },
+  "hyperparameters": {
+    "n_estimators": 200,
+    "max_depth": 5,
+    "learning_rate": 0.05,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "min_child_weight": 3,
+    "gamma": 0.1,
+    "scale_pos_weight": 1.0,
+    "eval_metric": "aucpr",
+    "early_stopping_rounds": 25,
+    "random_state": 42,
+    "n_jobs": -1
+  },
+  "evaluation_metrics": {
+    "pr_auc": 0.9975,
+    "roc_auc": 0.9999,
+    "f1_at_default_thresh": 0.972,
+    "precision_at_default_thresh": 0.9811,
+    "recall_at_default_thresh": 0.963,
+    "threshold_used": 0.5,
+    "optimal_threshold_f1": 0.5643,
+    "optimal_f1_score": 0.9811,
+    "confusion_matrix": {
+      "true_negatives": 2945,
+      "false_positives": 1,
+      "false_negatives": 2,
+      "true_positives": 52
+    },
+    "classification_report": {
+      "0": {
+        "precision": 0.999321343739396,
+        "recall": 0.9996605566870332,
+        "f1-score": 0.9994909214322077,
+        "support": 2946.0
+      },
+      "1": {
+        "precision": 0.9811320754716981,
+        "recall": 0.9629629629629629,
+        "f1-score": 0.9719626168224299,
+        "support": 54.0
+      },
+      "accuracy": 0.999,
+      "macro avg": {
+        "precision": 0.990226709605547,
+        "recall": 0.9813117598249981,
+        "f1-score": 0.9857267691273188,
+        "support": 3000.0
+      },
+      "weighted avg": {
+        "precision": 0.9989939369105773,
+        "recall": 0.999,
+        "f1-score": 0.9989954119492318,
+        "support": 3000.0
+      }
+    }
+  }
+}
