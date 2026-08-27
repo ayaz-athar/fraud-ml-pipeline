@@ -1,4 +1,4 @@
-﻿"""
+"""
 Unit tests for the alerts module (Threshold Evaluation, Logging, and Webhooks).
 """
 

@@ -1,4 +1,4 @@
-﻿"""
+"""
 Flask REST API for Real-Time Fraud Detection & Inference Logging.
 Exposes /health, /predict, /logs, /drift-report, and /performance endpoints with automated
 request/response logging, statistical drift dashboards, and rolling performance tracking.

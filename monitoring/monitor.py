@@ -1,4 +1,4 @@
-﻿"""
+"""
 Pipeline Monitoring Runner.
 Compares reference baseline data against incoming production data
 to detect distribution shifts, feature drift, and prediction drift.

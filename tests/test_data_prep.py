@@ -1,4 +1,4 @@
-﻿"""
+"""
 Unit tests for data preparation and SMOTE preprocessing.
 """
 

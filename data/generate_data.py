@@ -1,4 +1,4 @@
-﻿"""
+"""
 Synthetic Fraud Detection Dataset Generator.
 Generates realistic financial transaction data with class imbalance (~1.5% fraud rate),
 complex multi-modal distributions, realistic feature correlations, and noise.

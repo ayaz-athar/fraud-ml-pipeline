@@ -1,4 +1,4 @@
-﻿"""
+"""
 Model Performance Tracker & Delayed Ground-Truth Evaluation.
 Simulates delayed label arrivals (chargebacks / fraud disputes) and computes
 rolling time-window performance metrics (Accuracy, Precision, Recall, F1, ROC-AUC, PR-AUC),

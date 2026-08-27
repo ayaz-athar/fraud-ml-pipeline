@@ -1,4 +1,4 @@
-﻿"""
+"""
 Unit tests for the drift_detection module (Scipy KS-Test, PSI, HTML & JSON reports).
 """
 

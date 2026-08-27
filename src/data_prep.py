@@ -1,4 +1,4 @@
-﻿"""
+"""
 Data Preparation and Preprocessing Pipeline with SMOTE.
 Handles dataset ingestion, cleaning, stratified splitting, feature transformation,
 and training set oversampling using SMOTE to combat class imbalance without leakage.

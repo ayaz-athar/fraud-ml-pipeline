@@ -1,4 +1,4 @@
-﻿"""
+"""
 Inference Logger for Drift Analysis.
 Persists every prediction request (inputs, outputs, latency, timestamps)
 to SQLite database and appends to CSV for downstream monitoring.
@@ -18,15 +18,23 @@ import threading
 from typing import Dict, Any, List
 import pandas as pd
 
-DB_PATH = PROJECT_ROOT / "monitoring" / "prediction_logs.db"
-CSV_PATH = PROJECT_ROOT / "monitoring" / "logs.csv"
+IS_VERCEL = bool(os.getenv("VERCEL") or os.getenv("AWS_LAMBDA_FUNCTION_NAME"))
+if IS_VERCEL:
+    DB_PATH = Path("/tmp/prediction_logs.db")
+    CSV_PATH = Path("/tmp/logs.csv")
+else:
+    DB_PATH = PROJECT_ROOT / "monitoring" / "prediction_logs.db"
+    CSV_PATH = PROJECT_ROOT / "monitoring" / "logs.csv"
 
 _lock = threading.Lock()
 
 
 def init_db(db_path: Path = DB_PATH):
     """Initialize SQLite database and create logs table if not exists."""
-    os.makedirs(db_path.parent, exist_ok=True)
+    try:
+        os.makedirs(db_path.parent, exist_ok=True)
+    except Exception:
+        pass
     with _lock:
         conn = sqlite3.connect(str(db_path))
         cursor = conn.cursor()

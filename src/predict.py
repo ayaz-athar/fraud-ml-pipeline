@@ -1,4 +1,4 @@
-﻿"""
+"""
 Inference and Prediction Engine for Fraud Detection.
 Loads pre-trained model and preprocessor artifacts from models/ directory
 to generate real-time single-sample or batch inference with risk scoring.

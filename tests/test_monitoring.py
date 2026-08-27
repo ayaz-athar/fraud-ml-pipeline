@@ -1,4 +1,4 @@
-﻿"""
+"""
 Unit tests for drift detection and monitoring.
 """
 

@@ -1,4 +1,4 @@
-﻿"""
+"""
 Configuration Loader and Validator.
 Parses config.yaml and provides typed access and path resolution.
 """

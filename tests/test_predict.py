@@ -1,4 +1,4 @@
-﻿"""
+"""
 Unit tests for inference and prediction engine.
 """
 

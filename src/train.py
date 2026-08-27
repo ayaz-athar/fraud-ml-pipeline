@@ -1,4 +1,4 @@
-﻿"""
+"""
 Model Training Pipeline for Fraud Detection with XGBoost.
 Executes data preprocessing with SMOTE, model training with early stopping,
 evaluation, feature importance extraction, and artifact persistence to models/.

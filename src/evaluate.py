@@ -1,4 +1,4 @@
-﻿"""
+"""
 Model Evaluation Utilities.
 Comprehensive performance metrics for highly imbalanced classification,
 including PR-AUC, ROC-AUC, F1, Confusion Matrix, and Optimal Decision Threshold search.

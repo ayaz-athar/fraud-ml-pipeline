@@ -1,4 +1,4 @@
-﻿"""
+"""
 Unit tests for model training and artifact generation.
 """
 

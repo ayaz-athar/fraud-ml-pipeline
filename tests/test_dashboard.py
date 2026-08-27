@@ -1,4 +1,4 @@
-﻿"""
+"""
 Unit tests for Streamlit Dashboard data loading and tab data integrity.
 """
 

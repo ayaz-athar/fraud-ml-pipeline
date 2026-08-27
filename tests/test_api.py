@@ -1,4 +1,4 @@
-﻿"""
+"""
 Unit tests for Flask REST API endpoints and inference logging.
 """
 

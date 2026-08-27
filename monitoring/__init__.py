@@ -1,1 +1,1 @@
-﻿"""Monitoring Package for ML Model and Data Drift Detection."""
+"""Monitoring Package for ML Model and Data Drift Detection."""

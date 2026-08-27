@@ -1,4 +1,4 @@
-﻿"""
+"""
 Unit tests for the performance_tracker module (Delayed Ground-Truth & Rolling Metrics).
 """
 
