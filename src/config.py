@@ -86,11 +86,19 @@ def load_config(config_path: str = "config.yaml") -> Config:
     """Load configuration from a YAML file."""
     path_obj = Path(config_path).resolve()
     if not path_obj.exists():
-        current = Path.cwd()
-        candidate = current / "config.yaml"
-        if candidate.exists():
-            path_obj = candidate
-        else:
+        candidates = [
+            Path.cwd() / "config.yaml",
+            Path(__file__).resolve().parent.parent / "config.yaml",
+            Path("/var/task/config.yaml"),
+            Path("/vercel/path0/config.yaml")
+        ]
+        found = False
+        for cand in candidates:
+            if cand.exists():
+                path_obj = cand
+                found = True
+                break
+        if not found:
             raise FileNotFoundError(f"Configuration file not found at: {config_path}")
             
     base_dir = path_obj.parent
