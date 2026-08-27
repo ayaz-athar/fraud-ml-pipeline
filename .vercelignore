@@ -1,0 +1,10 @@
+tests/
+notebooks/
+dashboard.py
+monitoring/reports/
+.pytest_cache/
+__pycache__/
+*.ipynb
+*.png
+*.log
+.git/
