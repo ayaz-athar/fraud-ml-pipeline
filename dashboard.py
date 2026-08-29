@@ -761,7 +761,7 @@ with tab3:
 
         st.dataframe(
             filtered_df[display_columns].sort_values(by="timestamp", ascending=False) if "timestamp" in filtered_df.columns else filtered_df[display_columns],
-            use_container_width=True,
+            width="stretch",
             height=350
         )
 
@@ -771,5 +771,6 @@ with tab3:
             label="📥 Download Filtered Logs as CSV",
             data=csv_bytes,
             file_name=f"filtered_prediction_logs_{datetime.now().strftime('%Y%m%d_%H%M%S')}.csv",
-            mime="text/csv"
+            mime="text/csv",
+            width="stretch"
         )

@@ -1,5 +1,5 @@
 {
-  "created_at": "2026-08-27T20:35:35.075493",
+  "created_at": "2026-08-27T20:45:33.947970",
   "model_type": "XGBClassifier",
   "smote_applied": true,
   "smote_strategy": 0.25,
